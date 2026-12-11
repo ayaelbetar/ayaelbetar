@@ -13,6 +13,10 @@ AI now writes a lot of the code. I build the test systems that catch what it bre
 - Test AI and LLM features: hallucinations, accuracy, context and failure recovery
 - Product reviews with every test cycle: requirements, acceptance criteria and release risk
 
+**Featured work**
+
+- [**playwright-e2e-framework**](https://github.com/ayaelbetar/playwright-e2e-framework): Playwright + TypeScript framework for UI and API tests, with page objects, zod contract checks, sharded CI and a flaky-test report. [Live report](https://ayaelbetar.github.io/playwright-e2e-framework/)
+
 **Tools**
 
 Playwright · Selenium · Postman · Swagger · SQL · Git · CI/CD · BrowserStack · Charles Proxy · Jira · Azure DevOps · TestRail
