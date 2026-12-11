@@ -16,6 +16,7 @@ AI now writes a lot of the code. I build the test systems that catch what it bre
 **Featured work**
 
 - [**playwright-e2e-framework**](https://github.com/ayaelbetar/playwright-e2e-framework): Playwright + TypeScript framework for UI and API tests, with page objects, zod contract checks, sharded CI and a flaky-test report. [Live report](https://ayaelbetar.github.io/playwright-e2e-framework/)
+- [**case-studies**](https://github.com/ayaelbetar/case-studies): 10 product and engineering case studies from a React Native + Rails app: root-cause analysis, RTL, offline, feature flags, CI and billing.
 
 **Tools**
 
