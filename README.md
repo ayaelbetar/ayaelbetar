@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I'm Aya 👋
 
-<!--
-**ayaelbetar/ayaelbetar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SDET & Technical Product Manager** based in Egypt, working with product teams in Switzerland, Germany, the US and the UK.
 
-Here are some ideas to get you started:
+AI now writes a lot of the code. I build the test systems that catch what it breaks, and I make sure the team is building the right thing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I do**
+- Build test frameworks and tooling from scratch, wired into CI so every push is tested
+- Write production-quality test code and review developers' pull requests
+- Test at every level: unit, integration, contract, API, UI and performance
+- Own quality signals: flaky-test tracking, test environments and test data
+- Test AI and LLM features: hallucinations, accuracy, context and failure recovery
+- Product reviews with every test cycle: requirements, acceptance criteria and release risk
+
+**Tools**
+Playwright · Selenium · Postman · Swagger · SQL · Git · CI/CD · BrowserStack · Charles Proxy · Jira · Azure DevOps · TestRail
+
+**Certifications**
+ISTQB Foundation Level (CTFL) · ISTQB Mobile Application Testing (CT-MAT) · ISTQB AI Testing (CT-AI)
+
+**Work with me**
+Top Rated on Upwork with a 100% Job Success Score → [upwork.com/freelancers/ayaelbetar](https://www.upwork.com/freelancers/ayaelbetar)
+Product & QA Lead at [Tech Whales](https://www.upwork.com/agencies/1823717577173893120/), a product team for AI, web and mobile.
+
+Languages: Arabic and English (native), German (conversational)
