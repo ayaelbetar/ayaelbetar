@@ -23,6 +23,8 @@ ISTQB Foundation Level (CTFL) · ISTQB Mobile Application Testing (CT-MAT) · IS
 
 **Work with me**
 
+LinkedIn → [linkedin.com/in/aya-elbetar](https://www.linkedin.com/in/aya-elbetar/)
+
 Top Rated on Upwork with a 100% Job Success Score → [upwork.com/freelancers/ayaelbetar](https://www.upwork.com/freelancers/ayaelbetar)
 
 Product & QA Lead at [Tech Whales](https://www.upwork.com/agencies/1823717577173893120/), a product team for AI, web and mobile.
