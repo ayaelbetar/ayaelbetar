@@ -15,8 +15,11 @@ AI now writes a lot of the code. I build the test systems that catch what it bre
 
 **Featured work**
 
+- [**qa-automation-framework**](https://github.com/ayaelbetar/qa-automation-framework): Playwright + TypeScript tests for end-to-end journeys, accessibility (axe, WCAG 2.1 AA) and a performance budget, with a stability check on every pull request.
+- [**llm-eval-suite**](https://github.com/ayaelbetar/llm-eval-suite): evaluation tests for an LLM chatbot: grounded answers, hallucinations, refusals, language and consistency, with a CI gate that fails on regressions.
+- [**product-portfolio**](https://github.com/ayaelbetar/product-portfolio): one feature from idea to test plan: product brief, RICE prioritization, PRD, success metrics, acceptance criteria and test strategy.
 - [**playwright-e2e-framework**](https://github.com/ayaelbetar/playwright-e2e-framework): Playwright + TypeScript framework for UI and API tests, with page objects, zod contract checks, sharded CI and a flaky-test report. [Live report](https://ayaelbetar.github.io/playwright-e2e-framework/)
-- [**case-studies**](https://github.com/ayaelbetar/case-studies): 10 product and engineering case studies from a React Native + Rails app: root-cause analysis, RTL, offline, feature flags, CI and billing.
+- [**case-studies**](https://github.com/ayaelbetar/case-studies): 11 product and engineering case studies from a React Native + Rails app: root-cause analysis, RTL, offline, feature flags, CI, billing and quality practices.
 
 **Tools**
 
