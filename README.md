@@ -1,8 +1,8 @@
 ### Hi, I'm Aya 👋
 
-**SDET & Technical Product Manager** based in Egypt, working with product teams in Switzerland, Germany, the US and the UK.
+**Senior QA Engineer (SDET) & Technical Product Manager** based in Hurghada, Egypt, working with product teams in Switzerland, the US, the UK, Qatar and Saudi Arabia.
 
-**Portfolio:** [ayaelbetar.github.io/product-portfolio/profile](https://ayaelbetar.github.io/product-portfolio/profile/) · interactive, with three case studies and five planted bugs to find.
+**Portfolio:** [ayaelbetar.github.io/product-portfolio](https://ayaelbetar.github.io/product-portfolio/) · interactive, with three case studies and five planted bugs to find.
 
 AI now writes a lot of the code. I build the test systems that catch what it breaks, and I make sure the team is building the right thing.
 
@@ -46,4 +46,4 @@ Top Rated on Upwork with a 100% Job Success Score → [upwork.com/freelancers/ay
 
 Product & QA Lead at [Tech Whales](https://www.upwork.com/agencies/1823717577173893120/), a product team for AI, web and mobile.
 
-Languages: Arabic and English (native), German (conversational)
+Languages: Arabic (native), English (C1), German (B2)
