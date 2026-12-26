@@ -2,6 +2,8 @@
 
 **SDET & Technical Product Manager** based in Egypt, working with product teams in Switzerland, Germany, the US and the UK.
 
+**Portfolio:** [ayaelbetar.github.io/product-portfolio/profile](https://ayaelbetar.github.io/product-portfolio/profile/) · interactive, with three case studies and five planted bugs to find.
+
 AI now writes a lot of the code. I build the test systems that catch what it breaks, and I make sure the team is building the right thing.
 
 **What I do**
@@ -13,11 +15,18 @@ AI now writes a lot of the code. I build the test systems that catch what it bre
 - Test AI and LLM features: hallucinations, accuracy, context and failure recovery
 - Product reviews with every test cycle: requirements, acceptance criteria and release risk
 
-**Featured work**
+**One product, from idea to AI evals**
 
-- [**qa-automation-framework**](https://github.com/ayaelbetar/qa-automation-framework): Playwright + TypeScript tests for end-to-end journeys, accessibility (axe, WCAG 2.1 AA) and a performance budget, with a stability check on every pull request.
-- [**llm-eval-suite**](https://github.com/ayaelbetar/llm-eval-suite): evaluation tests for an LLM chatbot: grounded answers, hallucinations, refusals, language and consistency, with a CI gate that fails on regressions.
-- [**product-portfolio**](https://github.com/ayaelbetar/product-portfolio): one feature from idea to test plan: product brief, RICE prioritization, PRD, success metrics, acceptance criteria and test strategy.
+Three repositories follow the same demo product, *Story Shelf*, a children's reading app (fictional):
+
+| Step | Repository | What it shows |
+|---|---|---|
+| 1. Define | [**product-portfolio**](https://github.com/ayaelbetar/product-portfolio) | One feature from idea to test plan: product brief, RICE prioritization, PRD, success metrics, acceptance criteria and test strategy. |
+| 2. Test | [**qa-automation-framework**](https://github.com/ayaelbetar/qa-automation-framework) | Playwright + TypeScript tests for end-to-end journeys, accessibility (axe, WCAG 2.1 AA) and a performance budget, with a stability check on every pull request. |
+| 3. Evaluate the AI | [**llm-eval-suite**](https://github.com/ayaelbetar/llm-eval-suite) | Evaluation tests for the app's LLM chatbot: grounded answers, hallucinations, refusals, language and consistency, with a CI gate that fails on regressions. |
+
+**More work**
+
 - [**playwright-e2e-framework**](https://github.com/ayaelbetar/playwright-e2e-framework): Playwright + TypeScript framework for UI and API tests, with page objects, zod contract checks, sharded CI and a flaky-test report. [Live report](https://ayaelbetar.github.io/playwright-e2e-framework/)
 - [**case-studies**](https://github.com/ayaelbetar/case-studies): 11 product and engineering case studies from a React Native + Rails app: root-cause analysis, RTL, offline, feature flags, CI, billing and quality practices.
 
