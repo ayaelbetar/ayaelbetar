@@ -27,7 +27,7 @@ Three repositories follow the same demo product, *Story Shelf*, a children's rea
 
 **More work**
 
-- [**Read with Noor**](https://github.com/ayaelbetar/noory): a browser app for Arabic reading practice, built end to end as a proof of concept. A child reads a page aloud, the app evaluates the reading and plays the narrator. Plain JavaScript with 58 automated tests, plus the PRD and QA strategy.
+- [**Read with Noor**](https://github.com/ayaelbetar/read-with-noor): a browser app for Arabic reading practice, built end to end as a proof of concept. A child reads a page aloud, the app evaluates the reading and plays the narrator. Plain JavaScript with 58 automated tests, plus the PRD and QA strategy.
 - [**playwright-e2e-framework**](https://github.com/ayaelbetar/playwright-e2e-framework): Playwright + TypeScript framework for UI and API tests, with page objects, zod contract checks, sharded CI and a flaky-test report. [Live report](https://ayaelbetar.github.io/playwright-e2e-framework/)
 - [**case-studies**](https://github.com/ayaelbetar/case-studies): 11 product and engineering case studies from a React Native + Rails app: root-cause analysis, RTL, offline, feature flags, CI, billing and quality practices.
 
